@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "backlog-automatic",
+  "private_key_id": "309a42e5034c21224c03c61bde80fc3596eb2a8a",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDAmEP7BeujrAhu\n+cUmVdnohNw/3uH2T/kUcvRJsCK73GVcfRMj5bMZzCZw8EaW5jSRIkMeqHT7sPLO\n5EwFgFS9xIvHWo4rk6uhGLeOB/KNCgwIyZ7l3RHYLSLSRYkxe9huiVLH3Bo58Ge8\nglohpqxwTQLAUEJFdqxiqZQuk334OU7zg9bcNtl+785SV1NYLmipPmgaWWDYi73j\nP2FLfpHncA63s/COdFCLv7CxJnWKlgATAYuqu9ud50t7kxmLXkGnIp9MV5cOTDX3\nAu2kbFQlm1aEXa/0+NZtZTA88Wa0O24Avhk7oGx0YorUJV5Ix98ZEd9bagAbyivC\nGVoiWnZlAgMBAAECggEAGtVcK15QzXYLmsKsCEJP4QiZ00BPhUzxLDsz9AxZWolD\nihZXE1pOkNqTxIqFm0KpskruxRe9bM/jlJXUTbPqmqIGw5jHVCT39bMG6AANeD8d\nHCBTRj193fuz7U4I5l8V8ZiqcvQkp0vqeCZFPokFX4QrTPYhtaHqNLjhz3d3Rp0f\njf7W13Gu1fxZM0OL4fikwe8pn2J7u7oXeBrWgalUvtdPpTwvLlluSIj3JH1n82dD\nFjPxz0e+cKIqHfUxCGsZeGiF+861R9++zHbN4cTl9wOEcxe8EEjz+FTStAkrrJgW\nnVwe9M7PnQoKzEGR0cMKg0Ze8+E4w6xLcdXdeIVMBQKBgQDlQEDYStacQPy7Rqah\nYX405O7y5e0oM/iGHXeyMlS7dOEKj+C8LBktZEjufiO+5BNJ6tM95pS3/lYX6KAu\n9dY3njsI+z+6AbHmN5Tw3rOuf572LDDCW/S7If221/3sZ28P//pzKNYlF3YM7RkZ\nySFTUzMxOHA0d93SPU6HzLL2DwKBgQDXERaeDwxYuhbfIhkuvSvEHB9cH/s0ESow\nK1GwmSdqR0TYrxPCvOVzc4UClgUHNEjUrO6iAlmcyS8qUY84JMP0va7qKgwV8lwq\nAUUoIObUlW5NmVrY6AWkN1YBrtvEYO9g9leWdYptm9jXx1tFnF0cboMF4iabiGr8\nkxUGeK2gSwKBgBKsKxvy7IwJlwxB8uyOHlN8miHarHhr00BJQiiXhONH39SWZ32s\nMdjKpE4YpBy2QwPwRohyMYbTBnwoDHQGvg4Fq1VN8aDa5nyT5mPAH+6EopP2gXoz\nNznOyPWNnjcVLayl8uZSWy7mPE1NOpApG7fHvRGzQSBk6wJmz/CrsZ/tAoGAAWeP\nKkEW541vkM18NJ3vpzw3yDY9Qb3K9L2Trv+RDlSg0nlyO5dYOETM3ZN1PPLOdvUa\nKdyyESAPOsuFj+xNi0+h0M2tfocyquOPPA/a8hB3w/H4ceox/zyNRz2JGeM4LP3u\n3ICwAr89z0ryAaZfxUvDd0pezi055aRgQsaO+7kCgYBUuD5fLri40PV5UD4HItGs\nGOWLlLg2H9GjPvxHDygG2m4+U94mXgz83P8Oo1UxPTChH9Mc9Noj4FPA1y01B1d2\nDTbMf2k5Vh49JCRv7238IVoKkRB+oZUTHy/p3NEcAuopHwnf2OLnKVhlb9nk1un7\nm07FmDmg31+S8GuLSAUWZg==\n-----END PRIVATE KEY-----\n",
+  "client_email": "backlog-automatic@backlog-automatic.iam.gserviceaccount.com",
+  "client_id": "104680232363099742101",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/backlog-automatic%40backlog-automatic.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
